@@ -2,6 +2,8 @@
 
 Build a RESTful CRUD API for managing heroes with Rocket and Diesel.
 
+If you like Rocket, I built [crocket](https://crocket.dev), a C++26 web framework with the same feel. [heroes-crocket](https://github.com/sean3z/heroes-crocket) is a similar API written with it, using C++26 reflection.
+
 ## Requirements
 
 1. Rust and Cargo — current stable ([rustup](https://rustup.rs/))
